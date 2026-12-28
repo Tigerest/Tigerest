@@ -3,23 +3,24 @@
 </p>
 
 <p align="center">
-  我教高中物理，也在 <a href="https://space.bilibili.com/12562485"><strong>B 站做科技视频</strong></a>。<br>
-  看番、剪片、录翻唱，顺手写了这几个工具。
+  观众老爷大家好，我是大河李斯特！<br>
+  本来想在 <a href="https://space.bilibili.com/12562485"><strong>B站</strong></a> 教大家调播放器。。。<br>
+  怎么教着教着就<a href="https://www.bilibili.com/video/BV1UGxU6UEL4/"><strong>自己做了一个</strong></a>？？？
 </p>
 
 <p align="center">
   <a href="https://github.com/Tigerest/Tigerest-Theater"><picture>
-    <source media="(max-width: 1175px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/main/assets/theater.svg 0.65x">
-    <source media="(max-width: 1279px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/main/assets/theater.svg 1.16x">
-    <img src="./assets/theater.svg" alt="大河影院 · 连上 Emby 或 Jellyfin，开着弹幕追新番"></picture></a>&ensp;
+    <source media="(max-width: 1175px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/main/assets/theater.svg?v=2s 0.65x">
+    <source media="(max-width: 1279px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/main/assets/theater.svg?v=2m 1.16x">
+    <img src="./assets/theater.svg?v=2" alt="大河影院 · 五更琉璃打板。连接 Emby 或 Jellyfin，开着弹幕看番。"></picture></a>&ensp;
   <a href="https://github.com/Tigerest/dahe-toolbox"><picture>
-    <source media="(max-width: 1175px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/main/assets/toolbox.svg 0.65x">
-    <source media="(max-width: 1279px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/main/assets/toolbox.svg 1.16x">
-    <img src="./assets/toolbox.svg" alt="大河工具箱 · 剪视频、批量转码、封装字幕"></picture></a>&ensp;
+    <source media="(max-width: 1175px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/main/assets/toolbox.svg?v=2s 0.65x">
+    <source media="(max-width: 1279px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/main/assets/toolbox.svg?v=2m 1.16x">
+    <img src="./assets/toolbox.svg?v=2" alt="大河工具箱 · 五更琉璃抱着工具箱。不用敲命令就能封装字幕、剪视频、批量转码。"></picture></a>&ensp;
   <a href="https://github.com/Tigerest/Dahe-TakeRoom"><picture>
-    <source media="(max-width: 1175px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/main/assets/takeroom.svg 0.65x">
-    <source media="(max-width: 1279px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/main/assets/takeroom.svg 1.16x">
-    <img src="./assets/takeroom.svg" alt="大河录歌房 · 跟着提词录翻唱，同一句录几遍，切换试听"></picture></a>
+    <source media="(max-width: 1175px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/main/assets/takeroom.svg?v=2s 0.65x">
+    <source media="(max-width: 1279px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/main/assets/takeroom.svg?v=2m 1.16x">
+    <img src="./assets/takeroom.svg?v=2" alt="大河录歌房 · 五更琉璃戴着耳机唱歌。跟着提词录翻唱，同一句录几遍，切换试听。"></picture></a>
 </p>
 
 <p align="center">
