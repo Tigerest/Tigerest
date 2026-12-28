@@ -10,17 +10,20 @@
 
 <p align="center">
   <a href="https://github.com/Tigerest/Tigerest-Theater"><picture>
-    <source media="(max-width: 1175px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/main/assets/theater.svg?v=2s 0.65x">
-    <source media="(max-width: 1279px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/main/assets/theater.svg?v=2m 1.16x">
-    <img src="./assets/theater.svg?v=2" alt="大河影院 · 五更琉璃打板。连接 Emby 或 Jellyfin，开着弹幕看番。"></picture></a>&ensp;
+    <source media="(max-width: 1175px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/e93a9cb663fff45945724a9cbbf892dd09ddd17b/assets/theater.svg?size=small 0.65x">
+    <source media="(max-width: 1279px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/e93a9cb663fff45945724a9cbbf892dd09ddd17b/assets/theater.svg?size=medium 1.16x">
+    <source media="(min-width: 1280px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/e93a9cb663fff45945724a9cbbf892dd09ddd17b/assets/theater.svg 1x">
+    <img src="https://raw.githubusercontent.com/Tigerest/Tigerest/e93a9cb663fff45945724a9cbbf892dd09ddd17b/assets/theater.svg" alt="大河影院 · 五更琉璃打板。连接 Emby 或 Jellyfin，开着弹幕看番。"></picture></a>&ensp;
   <a href="https://github.com/Tigerest/dahe-toolbox"><picture>
-    <source media="(max-width: 1175px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/main/assets/toolbox.svg?v=2s 0.65x">
-    <source media="(max-width: 1279px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/main/assets/toolbox.svg?v=2m 1.16x">
-    <img src="./assets/toolbox.svg?v=2" alt="大河工具箱 · 五更琉璃抱着工具箱。不用敲命令就能封装字幕、剪视频、批量转码。"></picture></a>&ensp;
+    <source media="(max-width: 1175px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/e93a9cb663fff45945724a9cbbf892dd09ddd17b/assets/toolbox.svg?size=small 0.65x">
+    <source media="(max-width: 1279px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/e93a9cb663fff45945724a9cbbf892dd09ddd17b/assets/toolbox.svg?size=medium 1.16x">
+    <source media="(min-width: 1280px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/e93a9cb663fff45945724a9cbbf892dd09ddd17b/assets/toolbox.svg 1x">
+    <img src="https://raw.githubusercontent.com/Tigerest/Tigerest/e93a9cb663fff45945724a9cbbf892dd09ddd17b/assets/toolbox.svg" alt="大河工具箱 · 五更琉璃抱着工具箱。不用敲命令就能封装字幕、剪视频、批量转码。"></picture></a>&ensp;
   <a href="https://github.com/Tigerest/Dahe-TakeRoom"><picture>
-    <source media="(max-width: 1175px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/main/assets/takeroom.svg?v=2s 0.65x">
-    <source media="(max-width: 1279px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/main/assets/takeroom.svg?v=2m 1.16x">
-    <img src="./assets/takeroom.svg?v=2" alt="大河录歌房 · 五更琉璃戴着耳机唱歌。跟着提词录翻唱，同一句录几遍，切换试听。"></picture></a>
+    <source media="(max-width: 1175px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/e93a9cb663fff45945724a9cbbf892dd09ddd17b/assets/takeroom.svg?size=small 0.65x">
+    <source media="(max-width: 1279px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/e93a9cb663fff45945724a9cbbf892dd09ddd17b/assets/takeroom.svg?size=medium 1.16x">
+    <source media="(min-width: 1280px)" srcset="https://raw.githubusercontent.com/Tigerest/Tigerest/e93a9cb663fff45945724a9cbbf892dd09ddd17b/assets/takeroom.svg 1x">
+    <img src="https://raw.githubusercontent.com/Tigerest/Tigerest/e93a9cb663fff45945724a9cbbf892dd09ddd17b/assets/takeroom.svg" alt="大河录歌房 · 五更琉璃戴着耳机唱歌。跟着提词录翻唱，同一句录几遍，切换试听。"></picture></a>
 </p>
 
 <p align="center">
