@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="274" height="134" viewBox="0 0 274 134" role="img" aria-labelledby="title">
+ <title id="title">大河影院 · 接入 Emby / Jellyfin，开着弹幕追新番</title>
+ <defs>
+  <radialGradient id="sky" cx=".82" cy=".52" r=".76">
+   <stop stop-color="#5b375d"/><stop offset="1" stop-color="#131d39"/>
+  </radialGradient>
+  <linearGradient id="fur" x2="0" y2="1">
+   <stop stop-color="#3e3959"/><stop offset=".8" stop-color="#13152b"/>
+  </linearGradient>
+  <linearGradient id="iris" x2="0" y2="1">
+   <stop stop-color="#7955c4"/><stop offset=".7" stop-color="#bd97ff"/><stop offset="1" stop-color="#ffcee8"/>
+  </linearGradient>
+  <linearGradient id="accent" x2=".2" y2="1">
+   <stop stop-color="#ffcc91"/><stop offset="1" stop-color="#fc805f"/>
+  </linearGradient>
+ </defs>
+ <rect width="274" height="134" rx="13" fill="url(#sky)"/>
+ <g fill="#ffcc91">
+  <path transform="translate(158 38) scale(0.8)" d="M0-6Q.7-.8 5 0Q.7.8 0 6Q-.7.8-5 0Q-.7-.8 0-6Z"/><path transform="translate(253 21) scale(0.52)" d="M0-6Q.7-.8 5 0Q.7.8 0 6Q-.7.8-5 0Q-.7-.8 0-6Z"/><path transform="translate(253 92) scale(0.6)" d="M0-6Q.7-.8 5 0Q.7.8 0 6Q-.7.8-5 0Q-.7-.8 0-6Z"/><path transform="translate(131 113) scale(0.4)" d="M0-6Q.7-.8 5 0Q.7.8 0 6Q-.7.8-5 0Q-.7-.8 0-6Z"/>
+  <circle cx="138" cy="21" r="1"/><circle cx="168" cy="102" r="1"/><circle cx="232" cy="118" r=".9"/><circle cx="173" cy="26" r="1.1"/><circle cx="262" cy="64" r="1.2"/>
+ </g>
+ <g transform="translate(211 13)">
+  <ellipse cy="103" rx="46" ry="6" fill="#060e22" opacity=".42"/>
+  <path d="M-13 52Q-37 99 -12 103H16Q37 98 14 52Z" fill="#14162d" stroke="#0b0e23" stroke-width="2"/>
+  <g transform="rotate(-6 0 40)">
+    <path d="M-31 29Q-34 10 -31 2Q-29 -2 -13 15Q0 11 14 15Q28 0 31 2Q34 5 31 29C49 73 -47 74 -31 29Z" fill="url(#fur)" stroke="#0d1124" stroke-linejoin="round" stroke-width="2"/>
+    <path d="M-31 25Q-34 10 -31 2Q-29 -2 -13 15Q0 11 14 15Q28 0 31 2Q34 5 31 24" fill="none" stroke="#ffcc91" stroke-opacity=".8" stroke-width="1.4"/>
+    <path d="M-27 23l-1-14 10 9zM28 23V9l-10 10z" fill="#be89ab"/>
+    <path d="M-22 27l5-5m-1 5 4-4m15-4 2 4 3-5" fill="none" stroke="#8d8cbd" stroke-width="1.7" stroke-linecap="round" opacity=".4"/>
+    <g transform="translate(-13 37)">
+    <ellipse rx="6.8" ry="8.2" fill="url(#iris)"/><ellipse cx="-.5" cy="-1.2" rx="3.8" ry="6" fill="#17142d"/>
+    <circle cx="-2.8" cy="-3.4" r="2.35" fill="#fff"/><circle cx="2.9" cy="3.8" r="1.2" fill="#fff8e4"/>
+  </g><g transform="translate(13 37)">
+    <ellipse rx="6.8" ry="8.2" fill="url(#iris)"/><ellipse cx="-.5" cy="-1.2" rx="3.8" ry="6" fill="#17142d"/>
+    <circle cx="-2.8" cy="-3.4" r="2.35" fill="#fff"/><circle cx="2.9" cy="3.8" r="1.2" fill="#fff8e4"/>
+  </g>
+    <g fill="#e28cae" opacity=".58"><ellipse cx="-21" cy="46" rx="4.6" ry="2"/><ellipse cx="21" cy="46" rx="4.6" ry="2"/></g>
+    <path d="M-2 43h4l-2 2z" fill="#ffbeb7" stroke="#ffbeb7" stroke-linejoin="round"/>
+    <path d="M-5 47Q-3 51 0 47Q3 51 5 47" fill="none" stroke="#f2d8dd" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M-29 42l-10-2m11 6-10 2m67-6 10-2m-11 6 10 2" fill="none" stroke="#cdc4ee" stroke-linecap="round" opacity=".7"/>
+    <g transform="translate(22 18) rotate(18)">
+      <path d="M-9 13Q-8-4-1 0L6 12 0 9 -3 14-5 9z" fill="#c54367"/>
+      <path d="M-8 -6Q-10 -9 -2 -4L0 -2Q10 -11 9 -4L8 2Q7 7 0 2Q-8 9-8 3Z" stroke="#641d45" fill="#fe7086" stroke-linejoin="round"/>
+      <circle r="3.7" fill="#b02554"/><circle r="1.8" cy="-.5" fill="#ffb389"/>
+    </g>
+  </g>
+  <g transform="translate(-32 74) rotate(-6 32 16)" stroke="#111329" stroke-width="2.2" stroke-linejoin="round">
+    <rect width="64" height="38" rx="5" fill="#343653"/>
+    <path d="M0 1h64v8H0z" fill="url(#accent)"/>
+    <path d="M1 -2L0 -10l62 -8 1 8z" fill="url(#accent)"/>
+    <path d="M8 2h8l-5 6H3zm16 0h8l-5 6h-8zm16 0h8l-5 6h-8zm16 0h8l-5 6h-8zM6-10l8-1 6 6-8 1zm16-2 8-1 6 6-8 1zm16-2 8-1 6 6-8 1zm16-2 7-1 1 7-2 0z" stroke="none" fill="#282644"/>
+    <path d="M27 16l13 7-13 7z" stroke="#ffe1ac" stroke-width="2.4" fill="#ffe1ac"/>
+  </g>
+  <g fill="#242440" stroke="#0f142a" stroke-width="2">
+    <ellipse cx="-30" cy="93" rx="8" ry="7" transform="rotate(12 -30 88)"/>
+    <ellipse cx="30" cy="87" rx="8" ry="7" transform="rotate(-12 30 88)"/>
+  </g>
+  <path d="M-34 95q1-3 3-3m0 4q1-3 3-3m56 0q2 0 3 3m0 -4q2 0 3 3" stroke="#6b668e" stroke-linecap="round" fill="none" stroke-width="1.2"/>
+ </g>
+ <g font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <text x="19" y="45" font-weight="700" font-size="21" fill="white">大河影院</text>
+  <path d="M113 42l10-10m-9 0h9v9" fill="none" stroke="#ffcc91" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="19" y="79" font-size="13.7" fill="#e2e9ff">接入 Emby / Jellyfin<tspan x="19" y="101">开着弹幕追新番</tspan></text>
+ </g>
+</svg>

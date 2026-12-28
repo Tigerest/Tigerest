@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="274" height="134" viewBox="0 0 274 134" role="img" aria-labelledby="title">
+ <title id="title">大河工具箱 · 剪视频、批量转码，给 MKV 加上字幕</title>
+ <defs>
+  <radialGradient id="sky" cx=".82" cy=".52" r=".76">
+   <stop stop-color="#264f7d"/><stop offset="1" stop-color="#131d39"/>
+  </radialGradient>
+  <linearGradient id="fur" x2="0" y2="1">
+   <stop stop-color="#3e3959"/><stop offset=".8" stop-color="#13152b"/>
+  </linearGradient>
+  <linearGradient id="iris" x2="0" y2="1">
+   <stop stop-color="#7955c4"/><stop offset=".7" stop-color="#bd97ff"/><stop offset="1" stop-color="#ffcee8"/>
+  </linearGradient>
+  <linearGradient id="accent" x2=".2" y2="1">
+   <stop stop-color="#87e9ff"/><stop offset="1" stop-color="#5899fc"/>
+  </linearGradient>
+ </defs>
+ <rect width="274" height="134" rx="13" fill="url(#sky)"/>
+ <g fill="#87e9ff">
+  <path transform="translate(158 38) scale(0.8)" d="M0-6Q.7-.8 5 0Q.7.8 0 6Q-.7.8-5 0Q-.7-.8 0-6Z"/><path transform="translate(253 21) scale(0.52)" d="M0-6Q.7-.8 5 0Q.7.8 0 6Q-.7.8-5 0Q-.7-.8 0-6Z"/><path transform="translate(253 92) scale(0.6)" d="M0-6Q.7-.8 5 0Q.7.8 0 6Q-.7.8-5 0Q-.7-.8 0-6Z"/><path transform="translate(131 113) scale(0.4)" d="M0-6Q.7-.8 5 0Q.7.8 0 6Q-.7.8-5 0Q-.7-.8 0-6Z"/>
+  <circle cx="138" cy="21" r="1"/><circle cx="168" cy="102" r="1"/><circle cx="232" cy="118" r=".9"/><circle cx="173" cy="26" r="1.1"/><circle cx="262" cy="64" r="1.2"/>
+ </g>
+ <g transform="translate(211 13)">
+  <ellipse cy="103" rx="46" ry="6" fill="#060e22" opacity=".42"/>
+  <path d="M-13 52Q-37 99 -12 103H16Q37 98 14 52Z" fill="#14162d" stroke="#0b0e23" stroke-width="2"/>
+  <g transform="rotate(6 0 40)">
+    <path d="M-31 29Q-34 10 -31 2Q-29 -2 -13 15Q0 11 14 15Q28 0 31 2Q34 5 31 29C49 73 -47 74 -31 29Z" fill="url(#fur)" stroke="#0d1124" stroke-linejoin="round" stroke-width="2"/>
+    <path d="M-31 25Q-34 10 -31 2Q-29 -2 -13 15Q0 11 14 15Q28 0 31 2Q34 5 31 24" fill="none" stroke="#87e9ff" stroke-opacity=".8" stroke-width="1.4"/>
+    <path d="M-27 23l-1-14 10 9zM28 23V9l-10 10z" fill="#be89ab"/>
+    <path d="M-22 27l5-5m-1 5 4-4m15-4 2 4 3-5" fill="none" stroke="#8d8cbd" stroke-width="1.7" stroke-linecap="round" opacity=".4"/>
+    <g transform="translate(-13 37)">
+    <ellipse rx="6.8" ry="8.2" fill="url(#iris)"/><ellipse cx="-.5" cy="-1.2" rx="3.8" ry="6" fill="#17142d"/>
+    <circle cx="-2.8" cy="-3.4" r="2.35" fill="#fff"/><circle cx="2.9" cy="3.8" r="1.2" fill="#fff8e4"/>
+  </g><path d="M7 37q6 -6 12 0" stroke="#cfc0fc" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <g fill="#e28cae" opacity=".58"><ellipse cx="-21" cy="46" rx="4.6" ry="2"/><ellipse cx="21" cy="46" rx="4.6" ry="2"/></g>
+    <path d="M-2 43h4l-2 2z" fill="#ffbeb7" stroke="#ffbeb7" stroke-linejoin="round"/>
+    <path d="M-5 47Q-3 51 0 47Q3 51 5 47" fill="none" stroke="#f2d8dd" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M-29 42l-10-2m11 6-10 2m67-6 10-2m-11 6 10 2" fill="none" stroke="#cdc4ee" stroke-linecap="round" opacity=".7"/>
+    <g transform="translate(22 18) rotate(18)">
+      <path d="M-9 13Q-8-4-1 0L6 12 0 9 -3 14-5 9z" fill="#c54367"/>
+      <path d="M-8 -6Q-10 -9 -2 -4L0 -2Q10 -11 9 -4L8 2Q7 7 0 2Q-8 9-8 3Z" stroke="#641d45" fill="#fe7086" stroke-linejoin="round"/>
+      <circle r="3.7" fill="#b02554"/><circle r="1.8" cy="-.5" fill="#ffb389"/>
+    </g>
+  </g>
+  <g stroke="#111329" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-16 82L-23 67A10 10 0 0 1 -34 52L-28 59l6 -3-2-9A10 10 0 0 1-16 63L-8 80Z" fill="#d2e8ff"/>
+    <path d="M13 83L33 51" stroke-width="7"/><path d="M13 83L33 51" stroke="#d2e8ff" stroke-width="3"/>
+    <path d="M22 65L32 49Q37 43 42 53L31 70Z" fill="#ffc678"/>
+    <path d="M-14 82v-8q0 -5 5 -5h18q5 0 5 5v8" fill="none" stroke-width="7"/>
+    <path d="M-14 82v-8q0 -5 5 -5h18q5 0 5 5v8" fill="none" stroke="#a5d3ff" stroke-width="3"/>
+    <rect x="-34" y="78" width="68" height="33" rx="5" fill="url(#accent)"/>
+    <path d="M-34 91h68M-25 83h50" stroke="#234888" stroke-width="2"/>
+    <rect x="-7" y="86" width="14" height="10" rx="2" fill="#ffc579"/>
+    <path d="M-2 91h4"/>
+  </g>
+  <g fill="#242440" stroke="#0f142a" stroke-width="2">
+    <ellipse cx="-30" cy="88" rx="8" ry="7" transform="rotate(12 -30 88)"/>
+    <ellipse cx="30" cy="88" rx="8" ry="7" transform="rotate(-12 30 88)"/>
+  </g>
+  <path d="M-34 90q1-3 3-3m0 4q1-3 3-3m56 1q2 0 3 3m0 -4q2 0 3 3" stroke="#6b668e" stroke-linecap="round" fill="none" stroke-width="1.2"/>
+ </g>
+ <g font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <text x="19" y="45" font-weight="700" font-size="21" fill="white">大河工具箱</text>
+  <path d="M134 42l10-10m-9 0h9v9" fill="none" stroke="#87e9ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="19" y="79" font-size="13.7" fill="#e2e9ff">剪视频、批量转码<tspan x="19" y="101">给 MKV 加上字幕</tspan></text>
+ </g>
+</svg>
